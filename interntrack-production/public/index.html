@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InternTrack – Applications</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header>InternTrack · Applications</header>
+<main>
+  <section class="stats" id="stats"></section>
+  <section class="box"><h2>By status</h2><div id="byStatus"></div></section>
+  <section class="box"><h2>By role</h2><div id="byRole"></div></section>
+  <form class="box" id="form">
+    <h2>New application</h2>
+    <label>Name<input name="name" required></label>
+    <label>Email<input name="email" type="email" required></label>
+    <label>Role<select name="role" id="role" required></select></label>
+    <button>Send application</button>
+    <p id="msg" role="status"></p>
+  </form>
+  <section class="box"><h2>Applications</h2><div class="filters">
+    <input id="q" type="search" placeholder="Search name or email" aria-label="Search name or email">
+    <select id="fRole" aria-label="Filter by role"><option value="">All roles</option></select>
+    <select id="fStatus" aria-label="Filter by status"><option value="">All statuses</option></select></div><div id="list">Loading…</div></section>
+  <section class="box wide"><h2>Recent activity</h2><ul id="log"></ul></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
